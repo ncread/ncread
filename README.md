@@ -11,6 +11,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </div>
+<br>
 
 [![Noah's Github Activity](https://github-readme-activity-graph.vercel.app/graph?username=ncread&theme=high-contrast&area=true&point=FCE205&line=82C8E5)](https://github.com/ncread/github-readme-activity-graph)
 
