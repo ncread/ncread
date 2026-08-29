@@ -1,10 +1,3 @@
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════╗
-║         Noah Read  ·  Engineer  ·  Los Angeles, CA       ║
-╚══════════════════════════════════════════════════════════╝
-```
 </div>
 <div align="center">
     <a href="mailto:noahcread@gmail.com/">
