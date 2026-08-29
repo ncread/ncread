@@ -1,4 +1,12 @@
 <div align="center">
+
+```
+╔══════════════════════════════════════════════════════════╗
+║         Noah Read  ·  Engineer  ·  Los Angeles, CA       ║
+╚══════════════════════════════════════════════════════════╝
+```
+</div>
+<div align="center">
     <a href="mailto:noahcread@gmail.com/">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
@@ -20,4 +28,3 @@
   &nbsp;
   <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fnoahcread.com&label=noahcread&icon=lightning&color=FCE205&style=for-the-badge">
 </p>
-
