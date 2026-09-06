@@ -14,7 +14,7 @@
 </div>
 <br>
 
-[![Noah's Github Activity](https://github-readme-activity-graph.vercel.app/graph?username=ncread&theme=high-contrast&area=true&point=FCE205&line=82C8E5)](https://github.com/ncread/github-readme-activity-graph)
+[![Noah's Github Activity](https://github-readme-activity-graph-sage-alpha.vercel.app/graph?username=ncread&theme=high-contrast&area=true&point=FCE205&line=82C8E5)](https://github.com/ncread/github-readme-activity-graph)
 
 <p align="center">
   <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fncread&label=GitHub&icon=github&color=f0440a&style=for-the-badge">
